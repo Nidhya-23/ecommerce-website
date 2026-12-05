@@ -393,3 +393,106 @@ footer{
     text-align:center;
     padding:20px;
 }
+
+
+/* ===== LOGIN AND SIGNUP POPUP ===== */
+
+.auth-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.auth-overlay.active {
+    display: flex;
+}
+
+.auth-box {
+    background: #fffdf3;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border-radius: 15px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.auth-box h2 {
+    color: #6b5700;
+    margin-bottom: 10px;
+}
+
+.auth-box > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.close-auth {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #6b5700;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #e5dcae;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.auth-input:focus {
+    border-color: #d9aa00;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background: #f2c200;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-submit:hover {
+    background: #d9aa00;
+}
+
+.auth-switch {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.auth-switch a {
+    color: #9b7900;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#authMessage {
+    font-size: 13px;
+    color: #b00020;
+    margin-bottom: 10px;
+}
+
+[hidden] {
+    display: none !important;
+}
